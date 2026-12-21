@@ -1,506 +1,412 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Upix Club | Premium Access</title>
-    <style>
-        :root {
-            --bg-dark: #080b11;
-            --card-bg: #0f131a;
-            --card-border: #18202d;
-            --amber-bg: rgba(255, 193, 7, 0.08);
-            --amber-border: rgba(255, 193, 7, 0.3);
-            --amber-text: #ffc107;
-            --blue-btn: #1a68ff;
-            --green-btn: #00c853;
-            --text-main: #ffffff;
-            --text-muted: #8492a6;
-            --badge-cyan: #00f3ff;
-            --badge-green: #00c853;
-            --badge-orange: #ff9800;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <title>cas_xxx — Схемы и бонусы</title>
+  <style>
+    :root {
+      --bg: #070d0a;
+      --card: #0e1a14;
+      --card-border: rgba(255, 255, 255, 0.08);
+      --text: #f3f7f5;
+      --muted: #93a39b;
+      --accent: #10b981;
+      --accent-dark: #059669;
+      --tg: #2563eb;
+      --warn-bg: rgba(245, 158, 11, 0.12);
+      --warn-border: rgba(245, 158, 11, 0.35);
+      --warn-text: #fbbf24;
+    }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            -webkit-tap-highlight-color: transparent;
-        }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
 
-        body {
-            background-color: var(--bg-dark);
-            color: var(--text-main);
-            display: flex;
-            justify-content: center;
-            min-height: 100vh;
-            padding: 12px 10px 24px 10px;
-        }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top, #10261b 0%, var(--bg) 58%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 14px 14px 28px;
+      display: flex;
+      justify-content: center;
+    }
 
-        .wrapper {
-            width: 100%;
-            max-width: 480px;
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
+    .wrap {
+      width: 100%;
+      max-width: 430px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
 
-        /* Предупреждение VPN */
-        .vpn-warning {
-            background-color: var(--amber-bg);
-            border: 1px solid var(--amber-border);
-            border-radius: 12px;
-            padding: 12px 14px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 12px;
-            font-weight: 600;
-        }
+    .vpn-bar {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      border-radius: 14px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      text-align: center;
+    }
 
-        .vpn-left {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            color: var(--amber-text);
-        }
+    .channel-card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
 
-        .vpn-right {
-            text-transform: uppercase;
-            text-decoration: underline;
-            color: #ffffff;
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-        }
+    .channel-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
 
-        /* Клуб Telegram */
-        .tg-card {
-            background-color: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: 16px;
-            padding: 14px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-        }
+    .avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      object-fit: cover;
+      border: 1.5px solid rgba(16, 185, 129, 0.45);
+      background: #14241c;
+      flex-shrink: 0;
+    }
 
-        .tg-left {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
+    .channel-title {
+      font-size: 17px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
 
-        .tg-icon {
-            width: 46px;
-            height: 46px;
-            border-radius: 12px;
-            background: linear-gradient(135deg, #1e3c72, #2a5298);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 22px;
-            flex-shrink: 0;
-            box-shadow: 0 0 10px rgba(30, 60, 114, 0.4);
-        }
+    .badge-ok {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #052e16;
+      font-size: 11px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
 
-        .tg-info {
-            display: flex;
-            flex-direction: column;
-            gap: 2px;
-        }
+    .channel-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
 
-        .tg-title-row {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
+    .btn-tg {
+      background: var(--tg);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 10px 16px;
+      border-radius: 13px;
+      flex-shrink: 0;
+    }
 
-        .tg-name {
-            font-size: 15px;
-            font-weight: 700;
-        }
+    .promo-card {
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.16), rgba(14, 26, 20, 0.95));
+      border: 1px dashed rgba(16, 185, 129, 0.45);
+      border-radius: 22px;
+      padding: 16px;
+      text-align: center;
+    }
 
-        .badge-club {
-            background-color: rgba(255, 152, 0, 0.15);
-            color: #ff9800;
-            font-size: 9px;
-            font-weight: 800;
-            padding: 2px 5px;
-            border-radius: 4px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
+    .promo-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #6ee7b7;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
 
-        .tg-subtext {
-            font-size: 11px;
-            color: var(--text-muted);
-            line-height: 1.3;
-        }
+    .promo-btn {
+      width: 100%;
+      border: 0;
+      border-radius: 15px;
+      padding: 14px 16px;
+      background: var(--accent);
+      color: #042115;
+      font-size: 20px;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
 
-        .btn-blue {
-            background-color: var(--blue-btn);
-            color: #ffffff;
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 700;
-            padding: 10px 18px;
-            border-radius: 10px;
-            white-space: nowrap;
-            transition: opacity 0.2s;
-            display: inline-block;
-        }
+    .promo-btn:active {
+      background: var(--accent-dark);
+      transform: scale(0.99);
+    }
 
-        .btn-blue:active {
-            opacity: 0.85;
-        }
+    .promo-hint {
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
 
-        /* Промокод */
-        .promo-section {
-            background-color: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: 16px;
-            padding: 16px;
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 10px;
-        }
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 4px 2px 0;
+    }
 
-        .promo-label {
-            font-size: 13px;
-            font-weight: 600;
-            color: var(--text-main);
-            display: flex;
-            align-items: center;
-            gap: 4px;
-        }
+    .section-title {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
 
-        .promo-btn {
-            width: 80%;
-            background-color: #00b0ff;
-            background: linear-gradient(135deg, #00c853, #00e676);
-            color: #ffffff;
-            font-size: 16px;
-            font-weight: 800;
-            letter-spacing: 1.5px;
-            padding: 12px;
-            border-radius: 14px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            border: none;
-            cursor: pointer;
-            transition: transform 0.1s;
-        }
+    .section-tag {
+      font-size: 11.5px;
+      color: #6ee7b7;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
 
-        .promo-btn:active {
-            transform: scale(0.97);
-        }
+    .games {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
 
-        /* Заголовок секции */
-        .section-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 4px 6px;
-            margin-top: 4px;
-        }
+    .game-card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 11px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+    }
 
-        .sec-title {
-            font-size: 12px;
-            font-weight: 800;
-            color: var(--text-muted);
-            letter-spacing: 1px;
-            text-transform: uppercase;
-        }
+    .game-thumb {
+      width: 66px;
+      height: 66px;
+      border-radius: 15px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: #14241c;
+    }
 
-        .sec-badge {
-            font-size: 11px;
-            color: #00f3ff;
-            font-weight: 600;
-        }
+    .game-meta {
+      flex: 1;
+      min-width: 0;
+    }
 
-        /* Сетка игр в ряд */
-        .games-list {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
+    .game-name-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
 
-        .game-row {
-            background-color: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: 16px;
-            padding: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-            text-decoration: none;
-            color: inherit;
-        }
+    .game-name {
+      font-size: 15.5px;
+      font-weight: 700;
+    }
 
-        .game-left {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            flex: 1;
-            min-width: 0;
-        }
+    .pill {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16);
+      color: #6ee7b7;
+    }
 
-        .game-img {
-            width: 50px;
-            height: 50px;
-            border-radius: 12px;
-            object-fit: cover;
-            flex-shrink: 0;
-            background-color: #151b26;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-        }
+    .game-desc {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
 
-        .game-info {
-            display: flex;
-            flex-direction: column;
-            gap: 3px;
-            min-width: 0;
-        }
+    .btn-play {
+      background: var(--accent);
+      color: #042115;
+      font-weight: 800;
+      font-size: 13.5px;
+      padding: 10px 15px;
+      border-radius: 13px;
+      flex-shrink: 0;
+    }
 
-        .game-title-row {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            flex-wrap: wrap;
-        }
+    .footer {
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 11.5px;
+      color: var(--muted);
+      padding: 0 4px;
+    }
 
-        .game-title {
-            font-size: 15px;
-            font-weight: 700;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-
-        .badge-tag {
-            font-size: 9px;
-            font-weight: 800;
-            padding: 2px 5px;
-            border-radius: 4px;
-            text-transform: uppercase;
-            letter-spacing: 0.3px;
-        }
-
-        .badge-cyan { background-color: rgba(0, 243, 255, 0.15); color: #00f3ff; }
-        .badge-green { background-color: rgba(0, 200, 83, 0.15); color: #00c853; }
-        .badge-orange { background-color: rgba(255, 152, 0, 0.15); color: #ff9800; }
-
-        .game-desc {
-            font-size: 11px;
-            color: var(--text-muted);
-            line-height: 1.35;
-            display: -webkit-box;
-            -webkit-line-clamp: 2;
-            -webkit-box-orient: vertical;
-            overflow: hidden;
-        }
-
-        .btn-green {
-            background-color: var(--green-btn);
-            color: #ffffff;
-            font-size: 13px;
-            font-weight: 700;
-            padding: 10px 18px;
-            border-radius: 10px;
-            text-align: center;
-            white-space: nowrap;
-            flex-shrink: 0;
-            transition: opacity 0.2s;
-            border: none;
-            cursor: pointer;
-        }
-
-        .btn-green:active {
-            opacity: 0.85;
-        }
-
-        /* Футер */
-        .footer {
-            text-align: center;
-            font-size: 11px;
-            color: #4b586e;
-            margin-top: 10px;
-            padding-bottom: 10px;
-        }
-
-        /* Toast уведомление */
-        .toast {
-            position: fixed;
-            bottom: 30px;
-            left: 50%;
-            transform: translateX(-50%) translateY(100px);
-            background: #00c853;
-            color: #ffffff;
-            padding: 12px 24px;
-            border-radius: 30px;
-            font-size: 13px;
-            font-weight: 700;
-            box-shadow: 0 6px 20px rgba(0, 200, 83, 0.4);
-            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            z-index: 9999;
-        }
-        .toast.show {
-            transform: translateX(-50%) translateY(0);
-        }
-    </style>
+    .age {
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      padding: 4px 8px;
+      font-weight: 700;
+      color: var(--text);
+      flex-shrink: 0;
+    }
+  </style>
 </head>
 <body>
+  <main class="wrap">
+    <div class="vpn-bar">Перед стартом обязательно ВЫКЛЮЧИ VPN</div>
 
-<div class="wrapper">
-
-    <!-- VPN Предупреждение -->
-    <div class="vpn-warning">
-        <div class="vpn-left">
-            <span>⚠️</span>
-            <span>Перед началом игры обязательно</span>
+    <section class="channel-card">
+      <div class="channel-left">
+        <img class="avatar" src="avatar.jpg" alt="cas_xxx" referrerpolicy="no-referrer" />
+        <div style="min-width:0">
+          <div class="channel-title">cas_xxx <span class="badge-ok">✓</span></div>
+          <div class="channel-sub">Схемы, бонусы и свежие заносы</div>
         </div>
-        <div class="vpn-right">ВЫКЛЮЧИ VPN</div>
+      </div>
+      <a class="btn-tg" href="https://t.me/+-kxAjlgnRXthMDNi" referrerpolicy="no-referrer">Вступить</a>
+    </section>
+
+    <section class="promo-card">
+      <div class="promo-label">Бонус до +500% к депозиту</div>
+      <button class="promo-btn" id="copyPromo" type="button" data-code="UPIXWIN">
+        <span id="promoText">UPIXWIN</span>
+        <span aria-hidden="true">⧉</span>
+      </button>
+      <div class="promo-hint" id="promoHint">Скопируй и введи при регистрации</div>
+    </section>
+
+    <div class="section-head">
+      <span class="section-title">Топ игры</span>
+      <span class="section-tag">Высокая отдача</span>
     </div>
 
-    <!-- Клуб Telegram -->
-    <div class="tg-card">
-        <div class="tg-left">
-            <div class="tg-icon">💎</div>
-            <div class="tg-info">
-                <div class="tg-title-row">
-                    <span class="tg-name">Upix Club</span>
-                    <span class="badge-club">КЛУБ</span>
-                </div>
-                <span class="tg-subtext">Рабочие схемы, промокоды на бонусы и закрытый чат игроков</span>
-            </div>
+    <section class="games">
+      <a class="game-card" href="https://r1wmlge.com/ru/casino/play/v_pixmove:fallingpickaxe?p=625r" referrerpolicy="no-referrer">
+        <img class="game-thumb" src="falling_pickaxe.jpg" alt="Falling Pickaxe" referrerpolicy="no-referrer" />
+        <div class="game-meta">
+          <div class="game-name-row">
+            <span class="game-name">Falling Pickaxe</span>
+            <span class="pill">Хит</span>
+          </div>
+          <div class="game-desc">Разбивай блоки киркой и лови слитки</div>
         </div>
-        <a href="https://t.me/+-kxAjlgnRXthMDNi" target="_blank" class="btn-blue">Вступить</a>
-    </div>
+        <span class="btn-play">Играть</span>
+      </a>
 
-    <!-- Промокод -->
-    <div class="promo-section">
-        <div class="promo-label">Вводи промик и получай бонусы 👇</div>
-        <button class="promo-btn" onclick="copyPromo('UPIXWIN')">
-            <span>UPIXWIN</span>
-            <span>📋</span>
-        </button>
-    </div>
+      <a class="game-card" href="https://r1wmlge.com/ru/casino/play/v_1wingames:luckyjet?p=625r" referrerpolicy="no-referrer">
+        <img class="game-thumb" src="lucky_jet.jpg" alt="Lucky Jet" referrerpolicy="no-referrer" />
+        <div class="game-meta">
+          <div class="game-name-row">
+            <span class="game-name">Lucky Jet</span>
+            <span class="pill">Топ</span>
+          </div>
+          <div class="game-desc">Взлёт до x100 — забирай вовремя</div>
+        </div>
+        <span class="btn-play">Играть</span>
+      </a>
 
-    <!-- Заголовок секции -->
-    <div class="section-header">
-        <div class="sec-title">ТОП СЛОТОВ</div>
-        <div class="sec-badge">Высокая отдача</div>
-    </div>
+      <a class="game-card" href="https://r1wmlge.com/ru/casino/play/v_viperroyale:viperroyale?p=625r" referrerpolicy="no-referrer">
+        <img class="game-thumb" src="viper_royale.jpg" alt="Viper Royale" referrerpolicy="no-referrer" />
+        <div class="game-meta">
+          <div class="game-name-row">
+            <span class="game-name">Viper Royale</span>
+            <span class="pill">Новое</span>
+          </div>
+          <div class="game-desc">Быстрый раунд и жирный банк</div>
+        </div>
+        <span class="btn-play">Играть</span>
+      </a>
 
-    <!-- Сетка игр -->
-    <div class="games-list">
+      <a class="game-card" href="https://r1wmlge.com/?p=625r" referrerpolicy="no-referrer">
+        <img class="game-thumb" src="subway_surfing.jpg" alt="Subway Surfing" referrerpolicy="no-referrer" />
+        <div class="game-meta">
+          <div class="game-name-row">
+            <span class="game-name">Subway Surfing</span>
+            <span class="pill">Хит</span>
+          </div>
+          <div class="game-desc">Разгон без тормозов и бонусы</div>
+        </div>
+        <span class="btn-play">Играть</span>
+      </a>
 
-        <!-- Игра 1: Falling Pickaxe -->
-        <a href="https://r1wmlge.com/ru/casino/play/v_pixmove:fallingpickaxe?p=625r" target="_blank" class="game-row">
-            <div class="game-left">
-                <img src="https://sun9-61.vkuserphoto.ru/s/v1/ig2/PjKT5eEHSEYBFbX7mysSQKZaqsKUs12-_NQNIzE7zW5GjwFn6jl1UYhI8et9--9R5h9hugEif-T_tp8WuFDdl2g9.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1086x1448&from=bu&cs=640x0" alt="Falling Pickaxe" class="game-img">
-                <div class="game-info">
-                    <div class="game-title-row">
-                        <span class="game-title">Falling Pickaxe</span>
-                        <span class="badge-tag badge-cyan">Хит</span>
-                    </div>
-                    <span class="game-desc">Разбивай блоки киркой и лови золотые слитки в падении</span>
-                </div>
-            </div>
-            <div class="btn-green">Играть</div>
-        </a>
+      <a class="game-card" href="https://r1wmlge.com/ru/casino/play/v_1wingames:rocketqueen?p=625r" referrerpolicy="no-referrer">
+        <img class="game-thumb" src="rocket_queen.jpg" alt="Rocket Queen" referrerpolicy="no-referrer" />
+        <div class="game-meta">
+          <div class="game-name-row">
+            <span class="game-name">Rocket Queen</span>
+            <span class="pill">До x10000</span>
+          </div>
+          <div class="game-desc">Моментальный старт в один клик</div>
+        </div>
+        <span class="btn-play">Играть</span>
+      </a>
+    </section>
 
-        <!-- Игра 2: Lucky Jet (иконка вшита в код) -->
-        <a href="https://r1wmlge.com/ru/casino/play/v_1wingames:luckyjet?p=625r" target="_blank" class="game-row">
-            <div class="game-left">
-                <img src="data:image/jpeg;base64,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" alt="Lucky Jet" class="game-img">
-                <div class="game-info">
-                    <div class="game-title-row">
-                        <span class="game-title">Lucky Jet</span>
-                        <span class="badge-tag badge-green">Топ</span>
-                    </div>
-                    <span class="game-desc">Лети за максимальным иксом с Джо и забирай кэш до обрыва</span>
-                </div>
-            </div>
-            <div class="btn-green">Играть</div>
-        </a>
-
-        <!-- Игра 3: Viper Royale -->
-        <a href="https://r1wmlge.com/ru/casino/play/v_viperroyale:viperroyale?p=625r" target="_blank" class="game-row">
-            <div class="game-left">
-                <img src="https://viperroyale.me/static/img/viper-royale-game.webp" alt="Viper Royale" class="game-img">
-                <div class="game-info">
-                    <div class="game-title-row">
-                        <span class="game-title">Viper Royale</span>
-                        <span class="badge-tag badge-cyan">Новое</span>
-                    </div>
-                    <span class="game-desc">Управляй змейкой на арене и забирай баланс соперников</span>
-                </div>
-            </div>
-            <div class="btn-green">Играть</div>
-        </a>
-
-        <!-- Игра 4: Subway Surfing -->
-        <a href="https://r1wmlge.com/?p=625r" target="_blank" class="game-row">
-            <div class="game-left">
-                <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/7678068b-e2b6-412a-969b-1c8c03f8f9e6/dlw83j5-49bc65a9-8a2e-4b44-9b7b-76b888707f2c.jpg/v1/fill/w_720,h_710,q_75,strp/logo_for_subway_surfers_sakura_tokyo_by_nathanieltheartist_dlw83j5-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzEwIiwicGF0aCI6Ii9mLzc2NzgwNjhiLWUyYjYtNDEyYS05NjliLTFjOGMwM2Y4ZjllNi9kbHc4M2o1LTQ5YmM2NWE5LThhMmUtNGI0NC05YjdiLTc2Yjg4ODcwN2YyYy5qcGciLCJ3aWR0aCI6Ijw9NzIwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.Mmlwsv741IQMGmcB7Wx4QTOAJpNtEYLqn69_JeA-Mzw" alt="Subway Surfing" class="game-img">
-                <div class="game-info">
-                    <div class="game-title-row">
-                        <span class="game-title">Subway Surfing</span>
-                        <span class="badge-tag badge-cyan">Хит</span>
-                    </div>
-                    <span class="game-desc">Несись вперед, уворачивайся от преград и собирай бонусы</span>
-                </div>
-            </div>
-            <div class="btn-green">Играть</div>
-        </a>
-
-        <!-- Игра 5: Rocket Queen -->
-        <a href="https://r1wmlge.com/ru/casino/play/v_1wingames:rocketqueen?p=625r" target="_blank" class="game-row">
-            <div class="game-left">
-                <img src="https://lh3.googleusercontent.com/GcDXgliKf6IjmOGnQ2Z3-mnEfSv-Nz4KuaSG1PCwy2F_eVTRo2CqRW3B_ZABvwXf8g=h512" alt="Rocket Queen" class="game-img">
-                <div class="game-info">
-                    <div class="game-title-row">
-                        <span class="game-title">Rocket Queen</span>
-                        <span class="badge-tag badge-orange">до x10000</span>
-                    </div>
-                    <span class="game-desc">Космический краш с бешеными множителями в один клик</span>
-                </div>
-            </div>
-            <div class="btn-green">Играть</div>
-        </a>
-
-    </div>
-
-    <!-- Подвал -->
     <footer class="footer">
-        18+ • Контролируйте банк и играйте ответственно
+      <span>Только для совершеннолетних. Соблюдайте принципы ответственной игры.</span>
+      <span class="age">18+</span>
     </footer>
+  </main>
 
-</div>
+  <script>
+    (function () {
+      const btn = document.getElementById("copyPromo");
+      const textEl = document.getElementById("promoText");
+      const hintEl = document.getElementById("promoHint");
+      const code = btn.dataset.code || "UPIXWIN";
 
-<!-- Тост -->
-<div class="toast" id="toast">✅ Промокод скопирован!</div>
-
-<script>
-    function copyPromo(text) {
-        navigator.clipboard.writeText(text).then(() => {
-            const toast = document.getElementById('toast');
-            toast.classList.add('show');
-            setTimeout(() => toast.classList.remove('show'), 2000);
-        }).catch(() => {
-            alert('Промокод: ' + text);
-        });
-    }
-</script>
-
+      btn.addEventListener("click", async function () {
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(code);
+          } else {
+            const ta = document.createElement("textarea");
+            ta.value = code;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          }
+          textEl.textContent = "СКОПИРОВАНО";
+          hintEl.textContent = "Промокод " + code + " в буфере обмена";
+        } catch (e) {
+          hintEl.textContent = "Введи вручную: " + code;
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
