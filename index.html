@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="no-referrer" />
+  <link rel="icon" href="data:," />
   <title>cas_xxx — Схемы и бонусы</title>
   <style>
     :root {
@@ -290,7 +291,13 @@
 
     <section class="channel-card">
       <div class="channel-left">
-        <img class="avatar" src="photo_2026-12-21_12-05-34.jpg" alt="cas_xxx" referrerpolicy="no-referrer" />
+        <img
+          class="avatar"
+          src="photo_2026-12-21_12-05-34.jpg"
+          alt="cas_xxx"
+          referrerpolicy="no-referrer"
+          data-fallback="TG"
+        />
         <div style="min-width:0">
           <div class="channel-title">cas_xxx <span class="badge-ok">✓</span></div>
           <div class="channel-sub">Схемы, бонусы и свежие заносы</div>
@@ -315,7 +322,7 @@
 
     <section class="games">
       <a class="game-card" href="https://r1wmlge.com/ru/casino/play/v_pixmove:fallingpickaxe?p=625r" referrerpolicy="no-referrer">
-        <img class="game-thumb" src="Gemini_Generated_Image_15a16aa55e00d47a.jpeg" alt="Falling Pickaxe" referrerpolicy="no-referrer" />
+        <img class="game-thumb" src="Gemini_Generated_Image_15a16aa55e00d47a.jpeg" alt="Falling Pickaxe" referrerpolicy="no-referrer" data-fallback="FP" />
         <div class="game-meta">
           <div class="game-name-row">
             <span class="game-name">Falling Pickaxe</span>
@@ -327,7 +334,7 @@
       </a>
 
       <a class="game-card" href="https://r1wmlge.com/ru/casino/play/v_1wingames:luckyjet?p=625r" referrerpolicy="no-referrer">
-        <img class="game-thumb" src="Gemini_Generated_Image_15a16aa55e00d47a (1).jpeg" alt="Lucky Jet" referrerpolicy="no-referrer" />
+        <img class="game-thumb" src="Gemini_Generated_Image_15a16aa55e00d47a (1).jpeg" alt="Lucky Jet" referrerpolicy="no-referrer" data-fallback="LJ" />
         <div class="game-meta">
           <div class="game-name-row">
             <span class="game-name">Lucky Jet</span>
@@ -339,7 +346,7 @@
       </a>
 
       <a class="game-card" href="https://r1wmlge.com/ru/casino/play/v_viperroyale:viperroyale?p=625r" referrerpolicy="no-referrer">
-        <img class="game-thumb" src="Gemini_Generated_Image_15a16aa55e00d47a (2).jpeg" alt="Viper Royale" referrerpolicy="no-referrer" />
+        <img class="game-thumb" src="Gemini_Generated_Image_15a16aa55e00d47a (2).jpeg" alt="Viper Royale" referrerpolicy="no-referrer" data-fallback="VR" />
         <div class="game-meta">
           <div class="game-name-row">
             <span class="game-name">Viper Royale</span>
@@ -351,7 +358,7 @@
       </a>
 
       <a class="game-card" href="https://r1wmlge.com/?p=625r" referrerpolicy="no-referrer">
-        <img class="game-thumb" src="Gemini_Generated_Image_15a16aa55e00d47a (3).jpeg" alt="Subway Surfing" referrerpolicy="no-referrer" />
+        <img class="game-thumb" src="Gemini_Generated_Image_15a16aa55e00d47a (3).jpeg" alt="Subway Surfing" referrerpolicy="no-referrer" data-fallback="SS" />
         <div class="game-meta">
           <div class="game-name-row">
             <span class="game-name">Subway Surfing</span>
@@ -363,7 +370,7 @@
       </a>
 
       <a class="game-card" href="https://r1wmlge.com/ru/casino/play/v_1wingames:rocketqueen?p=625r" referrerpolicy="no-referrer">
-        <img class="game-thumb" src="Gemini_Generated_Image_15a16aa55e00d47a (4).jpeg" alt="Rocket Queen" referrerpolicy="no-referrer" />
+        <img class="game-thumb" src="Gemini_Generated_Image_15a16aa55e00d47a (4).jpeg" alt="Rocket Queen" referrerpolicy="no-referrer" data-fallback="RQ" />
         <div class="game-meta">
           <div class="game-name-row">
             <span class="game-name">Rocket Queen</span>
@@ -383,6 +390,24 @@
 
   <script>
     (function () {
+      const makeSvg = (label) =>
+        "data:image/svg+xml;charset=utf-8," +
+        encodeURIComponent(
+          `<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">` +
+            `<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">` +
+            `<stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#064e3b"/></linearGradient></defs>` +
+            `<rect width="128" height="128" rx="28" fill="url(#g)"/>` +
+            `<text x="64" y="76" text-anchor="middle" fill="#ecfdf5" font-family="Arial,sans-serif" font-size="40" font-weight="900">${label}</text>` +
+          `</svg>`
+        );
+
+      document.querySelectorAll("img[data-fallback]").forEach((img) => {
+        img.addEventListener("error", function onErr() {
+          img.removeEventListener("error", onErr);
+          img.src = makeSvg(img.dataset.fallback || "IMG");
+        });
+      });
+
       const btn = document.getElementById("copyPromo");
       const textEl = document.getElementById("promoText");
       const hintEl = document.getElementById("promoHint");
